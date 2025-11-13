@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harujae Guest Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8eff5 100%);
+            color: #2c3e50;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 16px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .section-title {
+            font-size: 1.4em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::before {
+            content: attr(data-emoji);
+            font-size: 1.3em;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .section li {
+            padding: 10px 0 10px 30px;
+            position: relative;
+        }
+
+        .section li::before {
+            content: '•';
+            position: absolute;
+            left: 10px;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        .section strong {
+            color: #764ba2;
+        }
+
+        .welcome-text {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 1.1em;
+        }
+
+        .footer strong {
+            color: #8ec5fc;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+
+            .section {
+                padding: 20px;
+            }
+
+            .section-title {
+                font-size: 1.2em;
+            }
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏡 Harujae Guest Guide</h1>
+            <p>Welcome to Your Home Away From Home</p>
+        </div>
+
+        <div class="content">
+            <div class="welcome-text">
+                <strong>Welcome to Harujae</strong> — thank you for staying with us. We hope you enjoy a peaceful and comfortable time here. Please take a moment to read the information below to make your stay pleasant and safe.
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🕑">Check-in & Check-out</h2>
+                <ul>
+                    <li><strong>Check-in:</strong> After 2:00 PM</li>
+                    <li><strong>Check-out:</strong> By 11:00 AM</li>
+                    <li>If you need to adjust the time, please contact us in advance. (Subject to availability.)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🌿">House Rules</h2>
+                <ul>
+                    <li>Please avoid loud noise or shouting, especially late at night. You are welcome to enjoy time with family, friends, or loved ones — just be considerate of our neighbors. (There's no floor below, so it's fine if children run or play inside 😊)</li>
+                    <li><strong>No smoking indoors</strong> (including e-cigarettes). Smoking inside may trigger the fire alarm. If indoor smoking is confirmed, <span class="highlight">immediate check-out will be required</span>. Smoking is only allowed in the designated outdoor area.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🍹">Mini Fridge & Complimentary Drinks</h2>
+                <ul>
+                    <li>A few drinks are prepared for you in the mini fridge. Each guest may enjoy one complimentary drink — it's a small gift from us.</li>
+                    <li>Please take only what matches the number of guests in your booking 😊</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="📺">Smart TV & OTT Services</h2>
+                <ul>
+                    <li>The TV in Harujae is a smart TV with access to <strong>Netflix, YouTube, Disney+</strong>, and other OTT services.</li>
+                    <li>For privacy reasons, we do not provide login accounts. Please use your own account and remember to log out before check-out.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🍳">Kitchen Use</h2>
+                <ul>
+                    <li>Please turn on the ventilation fan when cooking.</li>
+                    <li>Wash and tidy up all used dishes and cookware with the detergent provided.</li>
+                    <li>Avoid greasy or strong-smelling foods (like grilled pork belly or deep-fried dishes) as the smell may linger.</li>
+                    <li>Please clear out personal food items before check-out.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🛏">Bedding & Extra Guests</h2>
+                <ul>
+                    <li>Bedding is prepared according to the number of guests in your reservation.</li>
+                    <li>If you need extra bedding, please contact the host in advance.</li>
+                    <li>Unreported additional guests will incur an extra charge of <span class="highlight">30,000 KRW per person</span>.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🧺">Laundry</h2>
+                <ul>
+                    <li>You may freely use the washer with drying function.</li>
+                    <li>If you're unsure how to use it or if an error occurs, please send us a message. We'll guide you through or assist with troubleshooting.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🗑">Trash & Recycling</h2>
+                <ul>
+                    <li>Please separate general waste, recyclables, and food waste.</li>
+                    <li>Recycling bins are located next to the kitchen/entrance.</li>
+                    <li>Remove excess moisture from food waste before disposing of it.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🔥">Heating & Cooling</h2>
+                <ul>
+                    <li>Floor heating (ondol) can be controlled from the room wall panel.</li>
+                    <li>Use the remote control for air conditioning during summer.</li>
+                    <li>Please turn off all electric appliances and heating when leaving the house for long periods.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title" data-emoji="🚨">Emergency Information</h2>
+                <ul>
+                    <li>In case of fire, evacuate immediately and call <strong>119</strong>.</li>
+                    <li>A flashlight is provided in the entrance drawer/living room drawer.</li>
+                    <li>If any damage or malfunction occurs, please inform us right away. (Accidental damage is usually handled without penalty.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <strong>💬 Contact the Host</strong><br><br>
+            If you have any questions or experience any inconvenience, feel free to message us anytime. We'll be happy to help and make sure you have a wonderful stay 😊
+        </div>
+    </div>
+</body>
+</html>
